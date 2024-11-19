@@ -111,4 +111,53 @@ Hướng của dải đèn LED “CW” – theo chiều kim đồng hồ:
  
 ![ chất lượng chup](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/capture_quality.png)
 
+
+### Hiệu chỉnh màu sắc
+Để đến màn hình cài đặt hiệu chỉnh màu sắc, hãy nhấp vào nút tương ứng trên màn hình chính của chương trình, như thể hiện trong hình dưới đây
  
+![chỉnh màu ](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/color_correction.png)
+
+![chỉnh màu 2](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/Screenshot_1527580065-1024x576.png)
+
+Màn hình này hiển thị các thiết lập để kiểm soát hiệu chỉnh màu sắc và chọn hiệu ứng màu của đèn nền: Màu đơn, Hiệu ứng màu, Độ bão hòa màu, Độ sáng màu, Độ mờ màu và cài đặt gamma màu RGB:
+
+> ***Màu đơn*** – Cài đặt được sử dụng để chọn màu đèn nền. Cài đặt dành cho “CHẾ ĐỘ MÀU ĐƠN”:
+
+![màu đơn](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/single_color.png)
+
+ 
+
+> ***Hiệu ứng màu*** – Cài đặt cho phép bạn chọn hiệu ứng màu mong muốn của đèn nền. Cài đặt dành cho “CHẾ ĐỘ HIỆU ỨNG MÀU”:
+
+![hiệu ứng màu](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/color_effect.png)
+
+ 
+
+> ***Độ bão hòa màu*** – Điều chỉnh độ bão hòa màu của đèn nền. Điều chỉnh cho phép bạn tăng/giảm mức độ bão hòa của đèn nền:
+
+![độ bão hoà](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/color_saturation.png)
+
+
+ 
+
+> ***Độ sáng màu*** – Điều chỉnh độ sáng của màu đèn nền. Điều chỉnh cho phép bạn tăng/giảm mức độ sáng của màu đèn nền:
+
+![sáng màu](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/color_brightness.png)
+
+
+ 
+
+> ***Color Blur*** – Điều chỉnh độ mờ của màu đèn nền. Điều chỉnh cho phép bạn tăng/giảm mức độ mờ của đèn LED của đèn nền:
+
+![color blur](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/color_blur.png)
+
+
+ 
+
+> ***Gamma màu đỏ/xanh lá cây/xanh lam*** – Cài đặt hiệu chỉnh Gamma cho mỗi một trong ba màu chính trong bảng màu RGB:
+
+![gam màu](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/RGB_color_gamma.png)
+
+***
+
+
