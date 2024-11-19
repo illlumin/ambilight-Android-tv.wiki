@@ -30,11 +30,13 @@ Trên màn hình này có ba phần cài đặt: CÀI ĐẶT DẢI ĐÈN LED( LE
 
 ![cài đặt đèn led](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/led_strip_settings.png)
 
-> ***Đèn LED theo chiều ngang*** – Thiết lập này chỉ định số lượng đèn LED trong dải đèn LED theo chiều ngang, trong ví dụ như hình đối với màn hình 42 inch, là 28 đèn LED
+> ***Đèn LED theo chiều ngang***  
+– Thiết lập này chỉ định số lượng đèn LED trong dải đèn LED theo chiều ngang, trong ví dụ như hình đối với màn hình 42 inch, là 28 đèn LED
 
 ![led ngang](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/leds_horizontal.png)
 
-> ***Đèn LED theo chiều dọc*** – Thiết lập này thiết lập số lượng đèn LED theo chiều dọc, trong ví dụ như hình , đối với màn hình 42 inch là 16 đèn LED:
+> ***Đèn LED theo chiều dọc*** 
+– Thiết lập này thiết lập số lượng đèn LED theo chiều dọc, trong ví dụ như hình , đối với màn hình 42 inch là 16 đèn LED:
 
 ![led dọc](http://ambilight.tender-complex.ru/wp-content/uploads/2018/05/leds_vertical.png)
 
