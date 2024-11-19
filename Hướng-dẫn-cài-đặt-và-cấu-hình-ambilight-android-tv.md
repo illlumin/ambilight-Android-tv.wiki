@@ -161,3 +161,7 @@ Màn hình này hiển thị các thiết lập để kiểm soát hiệu chỉn
 ***
 
 
+**_Xem video test hiệu ứng _**
+
+[test ambilight](https://youtu.be/qyNLaqkQsZ8?si=qO7ewPYOcmKrJFgH)
+
