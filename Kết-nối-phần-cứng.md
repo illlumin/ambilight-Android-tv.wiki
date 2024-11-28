@@ -15,4 +15,4 @@
 - Dán đèn led theo Hướng mũi tên được in trên dãy led xác định hướng dữ liệu (theo chiều kim đồng hồ hoặc ngược chiều kim đồng hồ) và xác định số lượng đèn led ( chiều ngang và chiều dọc ( để lúc cấu hình app cho thuận tiện) .
 - Kết nối bộ điều khiển với cổng usb trên tivi bằng cáp dữ liệu , đầu 3pin cái của bộ điều khiển kết nối với jack 3pin đực của dãy led , cấp nguồn cho led đầu kết nối còn lại bằng adaptor. 
 
-![Kết nối theo hình](https://down-vn.img.susercontent.com/file/sg-11134201-7rdxk-lzt237zk15bg11.webp)
+![](https://down-vn.img.susercontent.com/file/sg-11134201-7reoq-m251t6iswnj684.webp)
