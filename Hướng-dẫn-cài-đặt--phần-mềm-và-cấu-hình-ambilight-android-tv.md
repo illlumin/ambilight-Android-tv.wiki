@@ -1,6 +1,6 @@
 # Cài đặt phần mềm và cấu hình
 ##  Cài đặt phần mềm
-- Kết nối ổ đĩa usb (kèm theo bộ sản phẩm) với cổng usb trên tv truy cập vào usb trên tv và cài đặt file ambilight.apk
+- Kết nối ổ đĩa usb với cổng usb trên tv truy cập vào usb trên tv và cài đặt file ambilight.apk
 - Đồng ý cài đặt app ngoài hoặc app không xác định nếu hệ thống yêu cầu.
 ## Cấu hình
 
